@@ -1,0 +1,87 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 63e27b568675f074ebbc679321732edd, type: 3}
+  m_Name: Level16
+  m_EditorClassIdentifier: 
+  <Name>k__BackingField: 16
+  <MaxTime>k__BackingField: 120
+  <MaxSteps>k__BackingField: 60
+  <ReferenceCanvasSize>k__BackingField: {x: 1828.7603, y: 927.12}
+  _ropeNodePositions:
+  - first: {x: 768.17444, y: -209.94415}
+    second: {x: 560.4176, y: 256.57605}
+  - first: {x: 768.17444, y: -209.94415}
+    second: {x: 536.3005, y: 309.86862}
+  - first: {x: 560.4176, y: 256.57605}
+    second: {x: -560.65985, y: 353.07108}
+  - first: {x: 536.3005, y: 309.86862}
+    second: {x: -586.4665, y: 253.63245}
+  - first: {x: -560.65985, y: 353.07108}
+    second: {x: 639.79736, y: 309.62976}
+  - first: {x: 33.868713, y: -334.89545}
+    second: {x: 57.194, y: -278.2199}
+  - first: {x: 33.868713, y: -334.89545}
+    second: {x: 589.4703, y: 352.8533}
+  - first: {x: 57.194, y: -278.2199}
+    second: {x: -526.31854, y: 252.45859}
+  - first: {x: 589.4703, y: 352.8533}
+    second: {x: -759.3418, y: -182.97914}
+  - first: {x: -526.31854, y: 252.45859}
+    second: {x: 747.5468, y: -267.9521}
+  - first: {x: 639.79736, y: 309.62976}
+    second: {x: -20.19902, y: -334.37048}
+  - first: {x: -759.3418, y: -182.97914}
+    second: {x: 31.57077, y: -19.75055}
+  - first: {x: -20.19902, y: -334.37048}
+    second: {x: -611.5471, y: 311.21884}
+  - first: {x: -611.5471, y: 311.21884}
+    second: {x: -25.687866, y: -20.157135}
+  - first: {x: 747.5468, y: -267.9521}
+    second: {x: -658.52844, y: -180.49832}
+  - first: {x: 31.57077, y: -19.75055}
+    second: {x: 671.656, y: -207.57318}
+  - first: {x: -586.4665, y: 253.63245}
+    second: {x: 617.40924, y: 255.0061}
+  - first: {x: 0.984848, y: 85.54073}
+    second: {x: 694.0359, y: -265.84143}
+  - first: {x: 0.984848, y: 85.54073}
+    second: {x: 5.880417, y: -237.08966}
+  - first: {x: -25.687866, y: -20.157135}
+    second: {x: 639.79736, y: 309.62976}
+  - first: {x: 617.40924, y: 255.0061}
+    second: {x: 54.785706, y: 40.402023}
+  - first: {x: -658.52844, y: -180.49832}
+    second: {x: -45.366516, y: -276.52002}
+  - first: {x: 694.0359, y: -265.84143}
+    second: {x: 5.880417, y: -237.08966}
+  - first: {x: -45.366516, y: -276.52002}
+    second: {x: -706.0439, y: -144.206}
+  - first: {x: -676.7388, y: -240.95602}
+    second: {x: -505.46524, y: 313.90875}
+  - first: {x: -676.7388, y: -240.95602}
+    second: {x: -49.68086, y: 39.462585}
+  - first: {x: 671.656, y: -207.57318}
+    second: {x: -505.46524, y: 313.90875}
+  - first: {x: -738.7565, y: -239.97223}
+    second: {x: 747.5468, y: -267.9521}
+  - first: {x: -738.7565, y: -239.97223}
+    second: {x: 31.57077, y: -19.75055}
+  - first: {x: -49.68086, y: 39.462585}
+    second: {x: 671.656, y: -207.57318}
+  - first: {x: 54.785706, y: 40.402023}
+    second: {x: 768.17444, y: -209.94415}
+  - first: {x: -706.0439, y: -144.206}
+    second: {x: 33.868713, y: -334.89545}
+  - first: {x: 719.60583, y: -164.47696}
+    second: {x: 536.3005, y: 309.86862}
+  - first: {x: 719.60583, y: -164.47696}
+    second: {x: -560.65985, y: 353.07108}

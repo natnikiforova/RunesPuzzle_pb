@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 63e27b568675f074ebbc679321732edd, type: 3}
+  m_Name: Level5
+  m_EditorClassIdentifier: 
+  <Name>k__BackingField: 5
+  <MaxTime>k__BackingField: 50
+  <MaxSteps>k__BackingField: 25
+  <ReferenceCanvasSize>k__BackingField: {x: 1828.7603, y: 927.12}
+  _ropeNodePositions:
+  - first: {x: 805.28796, y: 15.190674}
+    second: {x: -823.37976, y: -132.52972}
+  - first: {x: 805.28796, y: 15.190674}
+    second: {x: -7.5212555, y: 33.34385}
+  - first: {x: -823.37976, y: -132.52972}
+    second: {x: 807.04785, y: -108.923294}
+  - first: {x: -7.5212555, y: 33.34385}
+    second: {x: 722.8499, y: 373.47632}
+  - first: {x: 722.8499, y: 373.47632}
+    second: {x: -789.3603, y: 247.04767}
+  - first: {x: 807.04785, y: -108.923294}
+    second: {x: -766.5947, y: -384.0913}
+  - first: {x: -789.3603, y: 247.04767}
+    second: {x: -807.60876, y: 130.65634}
+  - first: {x: -807.60876, y: 130.65634}
+    second: {x: 754.04944, y: 251.3692}
+  - first: {x: -766.5947, y: -384.0913}
+    second: {x: 789.3357, y: 135.4003}
+  - first: {x: 754.04944, y: 251.3692}
+    second: {x: -826.13806, y: -3.5553436}
+  - first: {x: 789.3357, y: 135.4003}
+    second: {x: -749.17285, y: 362.98206}
+  - first: {x: -826.13806, y: -3.5553436}
+    second: {x: 776.8267, y: -361.34012}
+  - first: {x: 792.0897, y: -235.65125}
+    second: {x: -749.17285, y: 362.98206}
+  - first: {x: 792.0897, y: -235.65125}
+    second: {x: 805.28796, y: 15.190674}
+  - first: {x: 776.8267, y: -361.34012}
+    second: {x: -807.60876, y: 130.65634}
+  - first: {x: -811.55865, y: -264.2019}
+    second: {x: -7.5212555, y: 33.34385}
+  - first: {x: -811.55865, y: -264.2019}
+    second: {x: 722.8499, y: 373.47632}

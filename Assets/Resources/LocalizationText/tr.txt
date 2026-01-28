@@ -1,0 +1,38 @@
+{
+  "empty_text": "",
+
+  "login": "Giriş",
+  "cansel": "İptal",
+  "login_message": "Herhangi bir cihazda oynamaya devam edin ve hesabınıza giriş yaparak oyuncu sıralamasına katılın!",
+  
+  "levels": "Seviyeler",
+  "levels_abbreviated": "Sv.",
+  "marathon": "Maraton",
+  "settings": "Ayarlar",
+  "authorization": "Giriş",
+  
+  "transfer_progress_question": "Mevcut ilerlemenizi hesabınıza kaydetmek ister misiniz? Eski bulut kaydınız güncellenecektir",
+  "yes": "Evet",
+  "no": "Hayır",
+  
+  "sound": "Ses",
+  "volume": "Ses seviyesi",
+  "music": "Müzik",
+  "effects": "Etkiler",
+  "interface": "Arayüz",
+  "language": "Dil",
+  
+  "main_menu": "Ana menü",
+  "exit": "Çıkış",
+  "restart": "Yeniden başlat",
+  
+  "level": "Seviye",
+  "level_completed": "Yaşasın! Seviye tamamlandı!",
+  "level_lost": "Harika! Ama tüm yıldızları toplamaya çalışalım!",
+  
+  "record": "Rekor",
+  "score": "Scor",
+  "marathon_completed": "Yaşasın! Yeni rekor!",
+  "marathon_lose": "Hadi bir kez daha deneyelim!",
+  "start": "Başlangıç"
+}

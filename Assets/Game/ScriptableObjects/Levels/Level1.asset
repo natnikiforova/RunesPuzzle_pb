@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 63e27b568675f074ebbc679321732edd, type: 3}
+  m_Name: Level1
+  m_EditorClassIdentifier: 
+  <Name>k__BackingField: 1
+  <MaxTime>k__BackingField: 20
+  <MaxSteps>k__BackingField: 10
+  <ReferenceCanvasSize>k__BackingField: {x: 1828.7603, y: 927.12}
+  _ropeNodePositions:
+  - first: {x: -565.8218, y: 181.49399}
+    second: {x: 703.4337, y: 135.42097}
+  - first: {x: -565.8218, y: 181.49399}
+    second: {x: 288.16187, y: -271.17035}
+  - first: {x: 703.4337, y: 135.42097}
+    second: {x: -471.15094, y: -270.44183}
+  - first: {x: 288.16187, y: -271.17035}
+    second: {x: 192.30402, y: 344.7314}
+  - first: {x: -471.15094, y: -270.44183}
+    second: {x: 192.30402, y: 344.7314}

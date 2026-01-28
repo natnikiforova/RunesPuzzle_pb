@@ -1,0 +1,65 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 63e27b568675f074ebbc679321732edd, type: 3}
+  m_Name: Level8
+  m_EditorClassIdentifier: 
+  <Name>k__BackingField: 8
+  <MaxTime>k__BackingField: 40
+  <MaxSteps>k__BackingField: 25
+  <ReferenceCanvasSize>k__BackingField: {x: 1828.7603, y: 927.12}
+  _ropeNodePositions:
+  - first: {x: -651.8333, y: 54.42491}
+    second: {x: -379.97003, y: 315.27295}
+  - first: {x: -651.8333, y: 54.42491}
+    second: {x: 737.85583, y: 290.25058}
+  - first: {x: -379.97003, y: 315.27295}
+    second: {x: -423.1857, y: -212.93996}
+  - first: {x: 737.85583, y: 290.25058}
+    second: {x: -538.136, y: -456.3086}
+  - first: {x: -538.136, y: -456.3086}
+    second: {x: 117.89227, y: 392.7158}
+  - first: {x: 117.89227, y: 392.7158}
+    second: {x: 605.38293, y: -191.21799}
+  - first: {x: 605.38293, y: -191.21799}
+    second: {x: 323.3665, y: 418.59714}
+  - first: {x: 323.3665, y: 418.59714}
+    second: {x: -727.8054, y: 214.91841}
+  - first: {x: -727.8054, y: 214.91841}
+    second: {x: 129.58612, y: -29.0914}
+  - first: {x: -423.1857, y: -212.93996}
+    second: {x: 380.62985, y: 267.49924}
+  - first: {x: 380.62985, y: 267.49924}
+    second: {x: 212.20413, y: -274.8561}
+  - first: {x: 613.6225, y: 60.317574}
+    second: {x: 500.5238, y: -173.01544}
+  - first: {x: 613.6225, y: 60.317574}
+    second: {x: 480.83527, y: 429.61685}
+  - first: {x: 212.20413, y: -274.8561}
+    second: {x: -651.8333, y: 54.42491}
+  - first: {x: 596.7655, y: -340.24048}
+    second: {x: -826.0993, y: -245.12698}
+  - first: {x: 596.7655, y: -340.24048}
+    second: {x: -538.136, y: -456.3086}
+  - first: {x: -826.0993, y: -245.12698}
+    second: {x: 117.89227, y: 392.7158}
+  - first: {x: 833.08813, y: -366.7036}
+    second: {x: 737.85583, y: 290.25058}
+  - first: {x: 833.08813, y: -366.7036}
+    second: {x: -651.8333, y: 54.42491}
+  - first: {x: 129.58612, y: -29.0914}
+    second: {x: 620.52045, y: 247.00366}
+  - first: {x: 500.5238, y: -173.01544}
+    second: {x: 711.18976, y: 208.8522}
+  - first: {x: 480.83527, y: 429.61685}
+    second: {x: 620.52045, y: 247.00366}
+  - first: {x: 711.18976, y: 208.8522}
+    second: {x: 480.83527, y: 429.61685}

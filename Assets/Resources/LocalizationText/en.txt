@@ -1,0 +1,38 @@
+{
+  "empty_text": "",
+
+  "login": "Login",
+  "cansel": "Cansel",
+  "login_message": "Continue playing on any device and participate in the player rankings by logging in to your account!",
+  
+  "levels": "Levels",
+  "levels_abbreviated": "Lv.",
+  "marathon": "Marathon",
+  "settings": "Settings",
+  "authorization": "Login",
+  
+  "transfer_progress_question": "Save your current progress to your account? Your old cloud save will be updated",
+  "yes": "Yes",
+  "no": "No",
+  
+  "sound": "Sound",
+  "volume": "Volume",
+  "music": "Music",
+  "effects": "Effects",
+  "interface": "Interface",
+  "language": "Language",
+  
+  "main_menu": "Main menu",
+  "exit": "Exit",
+  "restart": "Restart",
+  
+  "level": "Level",
+  "level_completed": "Hooray! Level completed!",
+  "level_lost": "Great! But let's try to collect all the stars!",
+  
+  "record": "Record",
+  "score": "Score",
+  "marathon_completed": "Hooray! New record!",
+  "marathon_lose": "Let's try again!",
+  "start": "Start"
+}
